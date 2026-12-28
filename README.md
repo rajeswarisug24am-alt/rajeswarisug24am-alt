@@ -1,22 +1,32 @@
-<p align="center"><img src="./space.svg" alt="Rajeswari S, AI &amp; ML student" width="100%"/></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Rajeswari S, AI and ML student"></p>
 
-## 🧑‍🚀 Mission log
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajeswari-senthilkumar-842899307"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:rajeswaris.ug.24.am@francisxavier.ac.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-I'm Rajeswari S, studying B.E. Computer Science and Engineering (AI & ML) at Francis Xavier Engineering College, Tirunelveli (2024–2028). Open to internships.
+## `> ABOUT`
+- 🎓 B.E. CSE (AI & ML), Francis Xavier Engineering College, Tirunelveli (2024–2028)
+- 🤖 Building AI and web projects
+- 🔍 Looking for an internship
 
-## 🛰️ Toolkit
+## `> TECH`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-B8860B?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
-<p align="center"><img src="https://img.shields.io/badge/Python-14123a?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/TypeScript-14123a?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-14123a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/React-14123a?style=for-the-badge&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/FastAPI-14123a?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/HTML5-14123a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/></p>
+## `> PROJECTS`
+<p align="center">
+<a href="https://github.com/rajeswarisug24am-alt/mini-signal-desk-ai"><img src="assets/mini-signal-desk-ai.svg" width="49%" alt="Mini Signal Desk AI"></a>
+<a href="https://github.com/rajeswarisug24am-alt/CynarisProject"><img src="assets/CynarisProject.svg" width="49%" alt="ML Data Practice"></a>
+<a href="https://github.com/rajeswarisug24am-alt/rajeswari-e-commerce"><img src="assets/rajeswari-e-commerce.svg" width="49%" alt="ShopEasy"></a>
+<a href="https://github.com/rajeswarisug24am-alt/rajeswari-user-management"><img src="assets/rajeswari-user-management.svg" width="49%" alt="User Management"></a>
+</p>
 
-## 🪐 Projects
+## `> ACTIVITY`
+<p align="center"><img src="https://streak-stats.demolab.com?user=rajeswarisug24am-alt&theme=radical&hide_border=true" alt="GitHub streak"></p>
 
-| Planet | Mission | Built with |
-|---|---|---|
-| 🔴 [Mini Signal Desk AI](https://github.com/rajeswarisug24am-alt/mini-signal-desk-ai) | Customer feedback dashboard with a local AI agent that finds themes and priorities | Python, FastAPI, React, TypeScript, Qwen 2.5 |
-| 🟢 [ML Data Practice](https://github.com/rajeswarisug24am-alt/CynarisProject) | Feature engineering, scaling, selection, SMOTE and visualisation | Python |
-| 🟣 [ShopEasy](https://github.com/rajeswarisug24am-alt/rajeswari-e-commerce) | A mini e-commerce front end | HTML, CSS, JavaScript |
-| 🟠 [User Management System](https://github.com/rajeswarisug24am-alt/rajeswari-user-management) | A browser-based user management page | HTML |
-
-## 📡 Contact base
-
-<p align="center"><a href="https://www.linkedin.com/in/rajeswari-senthilkumar-842899307">LinkedIn</a> · <a href="mailto:rajeswaris.ug.24.am@francisxavier.ac.in">Email</a></p>
+<p align="center"><i>Exploring the universe of AI, one project at a time. 🚀</i></p>
