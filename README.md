@@ -16,6 +16,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-B8860B?style=flat-square&logo=javascript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 ## `> PROJECTS`
@@ -24,6 +25,7 @@
 <a href="https://github.com/rajeswarisug24am-alt/CynarisProject"><img src="assets/CynarisProject.svg" width="49%" alt="ML Data Practice"></a>
 <a href="https://github.com/rajeswarisug24am-alt/rajeswari-e-commerce"><img src="assets/rajeswari-e-commerce.svg" width="49%" alt="ShopEasy"></a>
 <a href="https://github.com/rajeswarisug24am-alt/rajeswari-user-management"><img src="assets/rajeswari-user-management.svg" width="49%" alt="User Management"></a>
+<a href="https://github.com/rajeswarisug24am-alt/SkillGap-AI"><img src="assets/SkillGap-AI.svg" width="49%" alt="SkillGap AI"></a>
 </p>
 
 ## `> ACTIVITY`
